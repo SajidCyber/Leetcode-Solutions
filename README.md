@@ -120,6 +120,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -631,6 +632,7 @@
 | [3477-fruits-into-baskets-ii](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -655,6 +657,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SajidCyber/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
 | ------- |
